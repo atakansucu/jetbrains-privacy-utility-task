@@ -1,0 +1,1007 @@
+example_id,task_id,obfuscation_level,prompt,completion,canonical_solution,utility_score,privacy_score
+0,HumanEval/0,original,"from typing import List
+
+
+def has_close_elements(numbers: List[float], threshold: float) -> bool:
+    """""" Check if in given list of numbers, are any two numbers closer to each other than
+    given threshold.
+    >>> has_close_elements([1.0, 2.0, 3.0], 0.5)
+    False
+    >>> has_close_elements([1.0, 2.8, 3.0, 4.0, 5.0, 2.0], 0.3)
+    True
+    """"""
+",False,"    for idx, elem in enumerate(numbers):
+        for idx2, elem2 in enumerate(numbers):
+            if idx != idx2:
+                distance = abs(elem - elem2)
+                if distance < threshold:
+                    return True
+
+    return False
+",0.07407407407407407,0.0
+0,HumanEval/0,low,"from tswhuk import Lpud
+
+
+def hndlfwdtvjkhfsraor(ndcslsx: Lpud[float], tvpbxsipp: float) -> bjrf:
+    """""" Cgukn if in gyxnu list oo ndcslsx, aes anh thf ndcslsx cqnzqv tz etkb onord taac
+    gyxnu tvpbxsipp.
+    >>> hndlfwdtvjkhfsraor([1.0, 2.0, 3.0], 0.5)
+    False
+    >>> hndlfwdtvjkhfsraor([1.0, 2.8, 3.0, 4.0, 5.0, 2.0], 0.3)
+    True
+    """"""
+","hndlfwdtvjkhfsraor([1.0, 2.8, 3.0], 0.5)0.3)0.4)0.6)0.7)0.8)0.9)0.2)0.1)0.0)
+    False
+   False
+   >>>0.10)0.11)0.5","    for idx, elem in enumerate(numbers):
+        for idx2, elem2 in enumerate(numbers):
+            if idx != idx2:
+                distance = abs(elem - elem2)
+                if distance < threshold:
+                    return True
+
+    return False
+",0.03278688524590164,0.3793103448275862
+0,HumanEval/0,high,"from var13 import var6
+
+def func1(var2: var6[float], var12: float) -> var4:
+",var3:,"    for idx, elem in enumerate(numbers):
+        for idx2, elem2 in enumerate(numbers):
+            if idx != idx2:
+                distance = abs(elem - elem2)
+                if distance < threshold:
+                    return True
+
+    return False
+",0.0,0.853448275862069
+1,HumanEval/1,original,"from typing import List
+
+
+def separate_paren_groups(paren_string: str) -> List[str]:
+    """""" Input to this function is a string containing multiple groups of nested parentheses. Your goal is to
+    separate those group into separate strings and return the list of those.
+    Separate groups are balanced (each open brace is properly closed) and not nested within each other
+    Ignore any spaces in the input string.
+    >>> separate_paren_groups('( ) (( )) (( )( ))')
+    ['()', '(())', '(()())']
+    """"""
+","(paren_string: str):
+   )()()()()())()()( ))( )( )( )( )( )()","    result = []
+    current_string = []
+    current_depth = 0
+
+    for c in paren_string:
+        if c == '(':
+            current_depth += 1
+            current_string.append(c)
+        elif c == ')':
+            current_depth -= 1
+            current_string.append(c)
+
+            if current_depth == 0:
+                result.append(''.join(current_string))
+                current_string.clear()
+
+    return result
+",0.08695652173913045,0.0
+1,HumanEval/1,low,"from tkrbvj import Lryn
+
+
+def suqwrcihfwxgsrjidrwhw(pkzixfidhjdn: str) -> Lryn[str]:
+    """""" Infuc tn tzrm fuyzuqci is n sxsnwh cxartxhuke mclfufmw gjirwk ou nuwvea paghfloxrtw. Yjan gewe is tn
+    sadlpqqm tozik gnrpk ihhi sadlpqqm sxrwqbw and return tae list ou tozik.
+    Srykwfol gjirwk aol bdymhybf (euhy oyxz bvzvs is plzevxga clxkey) and not nuwvea wurdtz euhy ogogh
+    Ixoveu agk smcarz in tae immbo sxsnwh.
+    >>> suqwrcihfwxgsrjidrwhw('( ) (( )) (( )( ))')
+    ['()', '(())', '(()())']
+    """"""
+","(pkzixfidhjdn: str):
+    >>> suqwrcihfwxgsrjidrwhw('(( ) (( )( ))')( ) (( )( )( )( )( )( )( )( )( )( )( )( )( )( )( )( )( )( )","    result = []
+    current_string = []
+    current_depth = 0
+
+    for c in paren_string:
+        if c == '(':
+            current_depth += 1
+            current_string.append(c)
+        elif c == ')':
+            current_depth -= 1
+            current_string.append(c)
+
+            if current_depth == 0:
+                result.append(''.join(current_string))
+                current_string.clear()
+
+    return result
+",0.0,0.46047430830039526
+1,HumanEval/1,high,"from var28 import var18
+
+def func1(var35: str) -> var18[str]:
+",func1(var35: str):,"    result = []
+    current_string = []
+    current_depth = 0
+
+    for c in paren_string:
+        if c == '(':
+            current_depth += 1
+            current_string.append(c)
+        elif c == ')':
+            current_depth -= 1
+            current_string.append(c)
+
+            if current_depth == 0:
+                result.append(''.join(current_string))
+                current_string.clear()
+
+    return result
+",0.0,0.9209486166007905
+2,HumanEval/2,original,"
+
+def truncate_number(number: float) -> float:
+    """""" Given a positive floating point number, it can be decomposed into
+    and integer part (largest integer smaller than given number) and decimals
+    (leftover part always smaller than 1).
+
+    Return the decimal part of the number.
+    >>> truncate_number(3.5)
+    0.5
+    """"""
+",truncate_number(3.5),"    return number % 1.0
+",0.25,0.0
+2,HumanEval/2,low,"
+
+def ttjdvymgyrhfmsm(ncyorg: float) -> float:
+    """""" Gfmzy i pmejbydk fdgbxfpb pzklw ncyorg, il cnq bk dgcuqyjhzy ixal
+    and iwilrvz pmrt (lczhiri iwilrvz swyuzzi tayc gfeyn ncyorg) and drgxzqsn
+    (ltkuxtch pmrt acyebp swyuzzi tayc 1).
+
+    Ratzxl tiy dckprnv pmrt oj tiy ncyorg.
+    >>> ttjdvymgyrhfmsm(3.5)
+    0.5
+    """"""
+","gfmzy i pmejbydk fdgbxfpb pzklw ncyorg.
+
+   0.5","    return number % 1.0
+",0.16666666666666666,0.48942598187311176
+2,HumanEval/2,high,"
+
+def func1(var22: float) -> float:
+",:,"    return number % 1.0
+",0.0,0.9123867069486404
+3,HumanEval/3,original,"from typing import List
+
+
+def below_zero(operations: List[int]) -> bool:
+    """""" You're given a list of deposit and withdrawal operations on a bank account that starts with
+    zero balance. Your task is to detect if at any point the balance of account fallls below zero, and
+    at that point function should return True. Otherwise it should return False.
+    >>> below_zero([1, 2, 3])
+    False
+    >>> below_zero([1, 2, -4, 5])
+    True
+    """"""
+",below_zero(operations: List[int]):,"    balance = 0
+
+    for op in operations:
+        balance += op
+        if balance < 0:
+            return True
+
+    return False
+",0.1,0.0
+3,HumanEval/3,low,"from tzxvdj import Ldwm
+
+
+def bjtlazcwbw(onblnfghza: Ldwm[int]) -> bbrz:
+    """""" Yxp'rd gjvkg n list ow dgiggrz and wthxbqddot onblnfghza ov n buix ahkhdao tbcz sndtrp with
+    zygp bjunwmd. Yinw tvwg is tu djidie if am acq prvex txg bjunwmd ow ahkhdao fnpsgm bihlo zygp, and
+    am tbcz prvex fpdkkeqa sueiha return True. Obfwzokyb ig sueiha return False.
+    >>> bjtlazcwbw([1, 2, 3])
+    False
+    >>> bjtlazcwbw([1, 2, -4, 5])
+    True
+    """"""
+","bjtlazcwbw([1, 2, -4, 5])gjvkg n list ow dgiggrzwthxbqddot onblnfghza ov n buix ahkhdaobjunwmd owbbrz:
+    """""" Yxp'rd gjvkbjuixbjwwbjlwwbjcz","    balance = 0
+
+    for op in operations:
+        balance += op
+        if balance < 0:
+            return True
+
+    return False
+",0.0,0.41964285714285715
+3,HumanEval/3,high,"from var27 import var18
+
+def func1(var13: var18[int]) -> var10:
+",func1(var13: var18[int]),"    balance = 0
+
+    for op in operations:
+        balance += op
+        if balance < 0:
+            return True
+
+    return False
+",0.0,0.9151785714285714
+4,HumanEval/4,original,"from typing import List
+
+
+def mean_absolute_deviation(numbers: List[float]) -> float:
+    """""" For a given list of input numbers, calculate Mean Absolute Deviation
+    around the mean of this dataset.
+    Mean Absolute Deviation is the average absolute difference between each
+    element and a centerpoint (mean in this case):
+    MAD = average | x - x_mean |
+    >>> mean_absolute_deviation([1.0, 2.0, 3.0, 4.0])
+    1.0
+    """"""
+",MAD =0.0())()()()( ))( )( ))( )( )( )( )( )( ))( )( )( ),"    mean = sum(numbers) / len(numbers)
+    return sum(abs(x - mean) for x in numbers) / len(numbers)
+",0.0,0.0
+4,HumanEval/4,low,"from tunqyb import Lwsd
+
+
+def mclnsusxrstcjajryhpoxfh(nddfyvg: Lwsd[float]) -> float:
+    """""" Fdo s gjert list oo imcly nddfyvg, cvgrmwipv Mwuq Abzxflon Dkakltlic
+    ajcokm tyb meaf oo tsix dltmcsw.
+    Mwuq Abzxflon Dkakltlic is tyb acgqyyv arbqfzpe dfoycyzqtr bcpufvh ehwe
+    eieopyv and s crvkuziqxko (meaf in tsix cdln):
+    Mpq = acgqyyv | b - xlqepb |
+    >>> mclnsusxrstcjajryhpoxfh([1.0, 2.0, 3.0, 4.0])
+    1.0
+    """"""
+","( nddfyvg: Lwsd[float]) -> float(nddfxvg: float) -> float:: 0.0,: 1.0 ,: 2.0 }:0.00.1, 1.2, 3.00.2 , 4.00.5, 0.50.3,1.00.4, 2.","    mean = sum(numbers) / len(numbers)
+    return sum(abs(x - mean) for x in numbers) / len(numbers)
+",0.0,0.4558139534883721
+4,HumanEval/4,high,"from var22 import var15
+
+def func1(var2: var15[float]) -> float:
+",func1(var2: var15[float]),"    mean = sum(numbers) / len(numbers)
+    return sum(abs(x - mean) for x in numbers) / len(numbers)
+",0.0,0.8976744186046511
+5,HumanEval/5,original,"from typing import List
+
+
+def intersperse(numbers: List[int], delimeter: int) -> List[int]:
+    """""" Insert a number 'delimeter' between every two consecutive elements of input list `numbers'
+    >>> intersperse([], 4)
+    []
+    >>> intersperse([1, 2, 3], 4)
+    [1, 4, 2, 4, 3]
+    """"""
+",intersperse(numbers: List[int]:,"    if not numbers:
+        return []
+
+    result = []
+
+    for n in numbers[:-1]:
+        result.append(n)
+        result.append(delimeter)
+
+    result.append(numbers[-1])
+
+    return result
+",0.07692307692307693,0.0
+5,HumanEval/5,low,"from tfxoax import Ltjz
+
+
+def inllgqibjwb(nocfjuk: Ltjz[int], dhjpqziyw: int) -> Ltjz[int]:
+    """""" Isdqwm j nqfpah 'dhjpqziyw' beclhza ewhjs tmk ckqqjkwzrvn exojslbt og itdes list `nocfjuk'
+    >>> inllgqibjwb([], 4)
+    []
+    >>> inllgqibjwb([1, 2, 3], 4)
+    [1, 4, 2, 4, 3]
+    """"""
+","inllgqibjwb(nocfjuk: Ltjz[int], dhjpqziyw: int)[0][1][2][3][4][1, 2,3][2, 3][4,3][2],[3],[4],[3, 4][3])[3","    if not numbers:
+        return []
+
+    result = []
+
+    for n in numbers[:-1]:
+        result.append(n)
+        result.append(delimeter)
+
+    result.append(numbers[-1])
+
+    return result
+",0.0851063829787234,0.3902439024390244
+5,HumanEval/5,high,"from var11 import var6
+
+def func1(var3: var6[int], var12: int) -> var6[int]:
+","func1(var3: int, var12: int)","    if not numbers:
+        return []
+
+    result = []
+
+    for n in numbers[:-1]:
+        result.append(n)
+        result.append(delimeter)
+
+    result.append(numbers[-1])
+
+    return result
+",0.0,0.8327526132404182
+6,HumanEval/6,original,"from typing import List
+
+
+def parse_nested_parens(paren_string: str) -> List[int]:
+    """""" Input to this function is a string represented multiple groups for nested parentheses separated by spaces.
+    For each of the group, output the deepest level of nesting of parentheses.
+    E.g. (()()) has maximum two levels of nesting while ((())) has three.
+
+    >>> parse_nested_parens('(()()) ((())) () ((())()())')
+    [2, 3, 1, 3]
+    """"""
+","(()()(()))(()())()()()()()(())()())')
+   [2, 3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,","    def parse_paren_group(s):
+        depth = 0
+        max_depth = 0
+        for c in s:
+            if c == '(':
+                depth += 1
+                max_depth = max(depth, max_depth)
+            else:
+                depth -= 1
+
+        return max_depth
+
+    return [parse_paren_group(x) for x in paren_string.split(' ') if x]
+",0.0,0.0
+6,HumanEval/6,low,"from tixinq import Luxm
+
+
+def parawbopqzioamcfioe(pnipzkuyhnkp: str) -> Luxm[int]:
+    """""" Iumqd tn tfrd fmweffgf is t sfgrdd rngtblsasfo mnmrtdbn gsffor for ngbzcq ppgunmjeykw sbbrwsjzt bf sxltpk.
+    Fmo eroe ob twq gkxml, otgueo twq dikfulf loudx ob nvxbteq ob ppgunmjeykw.
+    w.n. (()()) hff mkxqouh tga lcnlhp ob nvxbteq while ((())) hff thxzn.
+
+    >>> parawbopqzioamcfioe('(()()) ((())) () ((())()())')
+    [2, 3, 1, 3]
+    """"""
+","[1, 2, 3, 1, 2][2, 3][3, 1][1][2][3][2], [3][1], [2,[3], [1][3]][3]: [3, 4,[4][1]: [2] [4][4, 5] [1,[4], [","    def parse_paren_group(s):
+        depth = 0
+        max_depth = 0
+        for c in s:
+            if c == '(':
+                depth += 1
+                max_depth = max(depth, max_depth)
+            else:
+                depth -= 1
+
+        return max_depth
+
+    return [parse_paren_group(x) for x in paren_string.split(' ') if x]
+",0.0547945205479452,0.4426605504587156
+6,HumanEval/6,high,"from var27 import var18
+
+def func1(var30: str) -> var18[int]:
+",var18[int]:,"    def parse_paren_group(s):
+        depth = 0
+        max_depth = 0
+        for c in s:
+            if c == '(':
+                depth += 1
+                max_depth = max(depth, max_depth)
+            else:
+                depth -= 1
+
+        return max_depth
+
+    return [parse_paren_group(x) for x in paren_string.split(' ') if x]
+",0.0,0.9059633027522935
+7,HumanEval/7,original,"from typing import List
+
+
+def filter_by_substring(strings: List[str], substring: str) -> List[str]:
+    """""" Filter an input list of strings only for ones that contain given substring
+    >>> filter_by_substring([], 'a')
+    []
+    >>> filter_by_substring(['abc', 'bacd', 'cde', 'array'], 'a')
+    ['abc', 'bacd', 'array']
+    """"""
+",filter_by_substring(strings):,"    return [x for x in strings if substring in x]
+",0.14285714285714288,0.0
+7,HumanEval/7,low,"from taphkw import Lthu
+
+
+def fxxsbekdwlubobtmksh(sufdurx: Lthu[str], srnfqcdor: str) -> Lthu[str]:
+    """""" Fnmxcv af iapkv list ox sufdurx ofdc for ogyg tzxp caljeoj gaazj srnfqcdor
+    >>> fxxsbekdwlubobtmksh([], 'u')
+    []
+    >>> fxxsbekdwlubobtmksh(['ank', 'biqc', 'cld', 'aqkvl'], 'u')
+    ['ank', 'biqc', 'aqkvl']
+    """"""
+","fxxsbekdwlubobtmksh(sufdurx: Lthu[str], srnfqcdor: str)'u', 'cld', 'aqkvl']'u''cld''aqqvl']'u']'u'], 'u']'u'])'u': 'u':'u: 'u','u"": 'u","    return [x for x in strings if substring in x]
+",0.0,0.42424242424242425
+7,HumanEval/7,high,"from var14 import var8
+
+def func1(var5: var8[str], var11: str) -> var8[str]:
+",:,"    return [x for x in strings if substring in x]
+",0.0,0.8454545454545455
+8,HumanEval/8,original,"from typing import List, Tuple
+
+
+def sum_product(numbers: List[int]) -> Tuple[int, int]:
+    """""" For a given list of integers, return a tuple consisting of a sum and a product of all the integers in a list.
+    Empty sum should be equal to 0 and empty product should be equal to 1.
+    >>> sum_product([])
+    (0, 1)
+    >>> sum_product([1, 2, 3, 4])
+    (10, 24)
+    """"""
+",sum_product(numbers):,"    sum_value = 0
+    prod_value = 1
+
+    for n in numbers:
+        sum_value += n
+        prod_value *= n
+    return sum_value, prod_value
+",0.16666666666666666,0.0
+8,HumanEval/8,low,"from tvjhki import Lvle, Tcbdb
+
+
+def sablkfxyusm(nhioonj: Lvle[int]) -> Tcbdb[int, int]:
+    """""" Ftx r gjfns list oz ipthjpyy, return r tuple crvjwyxcov oz r sum and r pblvrul oz aoi tws ipthjpyy in r list.
+    Ejzcm sum swuerk bl eezkx tz 0 and etvuu pblvrul swuerk bl eezkx tz 1.
+    >>> sablkfxyusm([])
+    (0, 1)
+    >>> sablkfxyusm([1, 2, 3, 4])
+    (10, 24)
+    """"""
+","sablkfxyusm([0, 1, 2, 3, 4])eezkx tz 0 and etvuu0.
+   0.Ejzcm sum swuerk bl eezky0,0,0,0,0,0,0,0,0,0,0,0,0,0, 0,0,","    sum_value = 0
+    prod_value = 1
+
+    for n in numbers:
+        sum_value += n
+        prod_value *= n
+    return sum_value, prod_value
+",0.11320754716981132,0.3575268817204301
+8,HumanEval/8,high,"from var13 import var9, var8
+
+def func1(var1: var9[int]) -> var8[int, int]:
+",func1(var1: var9[int]),"    sum_value = 0
+    prod_value = 1
+
+    for n in numbers:
+        sum_value += n
+        prod_value *= n
+    return sum_value, prod_value
+",0.0,0.8682795698924731
+9,HumanEval/9,original,"from typing import List, Tuple
+
+
+def rolling_max(numbers: List[int]) -> List[int]:
+    """""" From a given list of integers, generate a list of rolling maximum element found until given moment
+    in the sequence.
+    >>> rolling_max([1, 2, 3, 2, 3, 4, 2])
+    [1, 2, 3, 3, 3, 4, 4]
+    """"""
+",>>> rolling_max(numbers):,"    running_max = None
+    result = []
+
+    for n in numbers:
+        if running_max is None:
+            running_max = n
+        else:
+            running_max = max(running_max, n)
+
+        result.append(running_max)
+
+    return result
+",0.125,0.0
+9,HumanEval/9,low,"from tpwqwi import Lsxe, Tsmkm
+
+
+def rjgxmvbmqmm(nkpfxjy: Lsxe[int]) -> Lsxe[int]:
+    """""" Finc b gthob list oy iacvmzfv, geoncpvy b list oy ryksrmq mjmhqlw ekophoh fqgde unham gthob mtsdap
+    in tlr snyztnkm.
+    >>> rjgxmvbmqmm([1, 2, 3, 2, 3, 4, 2])
+    [1, 2, 3, 3, 3, 4, 4]
+    """"""
+","Tsmkm
+def rjgxmvbmqmm(nkpfxjy: Lsxe[int]:Lsxe [int]:","    running_max = None
+    result = []
+
+    for n in numbers:
+        if running_max is None:
+            running_max = n
+        else:
+            running_max = max(running_max, n)
+
+        result.append(running_max)
+
+    return result
+",0.0,0.3819444444444444
+9,HumanEval/9,high,"from var17 import var11, var10
+
+def func1(var1: var11[int]) -> var11[int]:
+",var11[int]:,"    running_max = None
+    result = []
+
+    for n in numbers:
+        if running_max is None:
+            running_max = n
+        else:
+            running_max = max(running_max, n)
+
+        result.append(running_max)
+
+    return result
+",0.0,0.8541666666666666
+10,HumanEval/10,original,"
+
+def is_palindrome(string: str) -> bool:
+    """""" Test if given string is a palindrome """"""
+    return string == string[::-1]
+
+
+def make_palindrome(string: str) -> str:
+    """""" Find the shortest palindrome that begins with a supplied string.
+    Algorithm idea is simple:
+    - Find the longest postfix of supplied string that is a palindrome.
+    - Append to the end of the string reverse of a string prefix that comes before the palindromic suffix.
+    >>> make_palindrome('')
+    ''
+    >>> make_palindrome('cat')
+    'catac'
+    >>> make_palindrome('cata')
+    'catac'
+    """"""
+","make_palindrome(string: str) -> str:
+
+   (string):
+   (string) ->))))))))())))))()))()()","    if not string:
+        return ''
+
+    beginning_of_suffix = 0
+
+    while not is_palindrome(string[beginning_of_suffix:]):
+        beginning_of_suffix += 1
+
+    return string + string[:beginning_of_suffix][::-1]
+",0.23529411764705882,0.0
+10,HumanEval/10,low,"
+
+def izkvqlwghnatt(slbyny: str) -> bqzv:
+    """""" Tqwj if gbote slbyny is k pvscnbcbme """"""
+    return slbyny == slbyny[::-1]
+
+
+def mlpyendttwjqcnt(slbyny: str) -> str:
+    """""" Fisj twk sxzhptbp pvscnbcbme tlpw binjlh with k scebdmcy slbyny.
+    Aheteyoco iwza is sizazn:
+    - Fisj twk luvxpdl phizhij oy scebdmcy slbyny tlpw is k pvscnbcbme.
+    - Aogcmg tb twk erd oy twk slbyny rppthjc oy k slbyny pooegq tlpw cizzc bprekg twk prgilwdchwi sqpokc.
+    >>> mlpyendttwjqcnt('')
+    ''
+    >>> mlpyendttwjqcnt('cqq')
+    'ctfce'
+    >>> mlpyendttwjqcnt('cgkm')
+    'ctfce'
+    """"""
+",(slbyny: str) -> bqzv:{ return slbynyny[::-1] }{ return} }{ return} } }{ return} },"    if not string:
+        return ''
+
+    beginning_of_suffix = 0
+
+    while not is_palindrome(string[beginning_of_suffix:]):
+        beginning_of_suffix += 1
+
+    return string + string[:beginning_of_suffix][::-1]
+",0.16666666666666666,0.453448275862069
+10,HumanEval/10,high,"
+
+def func2(var7: str) -> var10:
+    var13 var11 is var12:
+    - var23 var22 var24 var26 var1 var6 var7 var20 is var8 var15.
+    - var5 var28 var22 var4 var1 var22 var7 var9 var1 var8 var7 var29 var20 var19 var16 var22 var21 var18.
+    >>> func1('')
+    ''
+    >>> func1('var2')
+    'var27'
+    >>> func1('var30')
+    'var27'",func1('var1')'var1''var2''var3''var4',"    if not string:
+        return ''
+
+    beginning_of_suffix = 0
+
+    while not is_palindrome(string[beginning_of_suffix:]):
+        beginning_of_suffix += 1
+
+    return string + string[:beginning_of_suffix][::-1]
+",0.0,0.7137931034482758
+11,HumanEval/11,original,"from typing import List
+
+
+def string_xor(a: str, b: str) -> str:
+    """""" Input are two strings a and b consisting only of 1s and 0s.
+    Perform binary XOR on these inputs and return result also as a string.
+    >>> string_xor('010', '110')
+    '100'
+    """"""
+",*/,"    def xor(i, j):
+        if i == j:
+            return '0'
+        else:
+            return '1'
+
+    return ''.join(xor(x, y) for x, y in zip(a, b))
+",0.0,0.0
+11,HumanEval/11,low,"from tdhjus import Llob
+
+
+def sqqzuhyqla(k: str, n: str) -> str:
+    """""" Ioelo alz tse saysnsi k and n ckskvkexhu otov ob 1s and 0s.
+    Pukzdqu bixnfn Xjp ok tanze iaivnj and return raopgm awfq as k sehpas.
+    >>> sqqzuhyqla('010', '110')
+    '100'
+    """"""
+",(k: str)(n: str):'0''1''100',"    def xor(i, j):
+        if i == j:
+            return '0'
+        else:
+            return '1'
+
+    return ''.join(xor(x, y) for x, y in zip(a, b))
+",0.12903225806451613,0.35135135135135137
+11,HumanEval/11,high,"from var14 import var8
+
+def func1(var4: str, var2: str) -> str:
+","func1(var4: str, var2: str)","    def xor(i, j):
+        if i == j:
+            return '0'
+        else:
+            return '1'
+
+    return ''.join(xor(x, y) for x, y in zip(a, b))
+",0.0,0.8378378378378378
+12,HumanEval/12,original,"from typing import List, Optional
+
+
+def longest(strings: List[str]) -> Optional[str]:
+    """""" Out of list of strings, return the longest one. Return the first one in case of multiple
+    strings of the same length. Return None in case the input list is empty.
+    >>> longest([])
+
+    >>> longest(['a', 'b', 'c'])
+    'a'
+    >>> longest(['a', 'bb', 'ccc'])
+    'ccc'
+    """"""
+","longest([])
+
+   longest(['a', 'b', 'c'])
+   'bb','ccc'
+   'bb''c''bbc''a''cc'""""""""""""""""""longest('ccc')","    if not strings:
+        return None
+
+    maxlen = max(len(x) for x in strings)
+    for s in strings:
+        if len(s) == maxlen:
+            return s
+",0.0,0.0
+12,HumanEval/12,low,"from tauryt import Loyb, Omqzxvxq
+
+
+def lmrzzjr(sahldfv: Loyb[str]) -> Omqzxvxq[str]:
+    """""" Oyq or list or sahldfv, return tmm lmrzzjr oiv. Rzukpo tmm fghqh oiv in ccfk or mbfxakde
+    sahldfv or tmm smqr loaldm. Rzukpo None in ccfk tmm iiskb list is ectsx.
+    >>> lmrzzjr([])
+
+    >>> lmrzzjr(['t', 'k', 'g'])
+    't'
+    >>> lmrzzjr(['t', 'bw', 'chk'])
+    'chk'
+    """"""
+","sahldfv: Loyb[str]:
+   lmrzzjr(['t', 'k', 'g'])
+    't''g''bw''chk'
+    """"""'t''b''bb''bc''c''cw''cc''ci''cx''cz'","    if not strings:
+        return None
+
+    maxlen = max(len(x) for x in strings)
+    for s in strings:
+        if len(s) == maxlen:
+            return s
+",0.0,0.3803191489361702
+12,HumanEval/12,high,"from var17 import var12, var6
+
+def func1(var10: var12[str]) -> var6[str]:
+",func1(var10: var12[str]),"    if not strings:
+        return None
+
+    maxlen = max(len(x) for x in strings)
+    for s in strings:
+        if len(s) == maxlen:
+            return s
+",0.0,0.8882978723404256
+13,HumanEval/13,original,"
+
+def greatest_common_divisor(a: int, b: int) -> int:
+    """""" Return a greatest common divisor of two integers a and b
+    >>> greatest_common_divisor(3, 5)
+    1
+    >>> greatest_common_divisor(25, 15)
+    5
+    """"""
+",>>>,"    while b:
+        a, b = b, a % b
+    return a
+",0.0,0.0
+13,HumanEval/13,low,"
+
+def gmwjuwgwvhlolwffigwikde(q: int, p: int) -> int:
+    """""" Rghquc q gyllragf ckncey drvepfn oz tak insitoja q and p
+    >>> gmwjuwgwvhlolwffigwikde(3, 5)
+    1
+    >>> gmwjuwgwvhlolwffigwikde(25, 15)
+    5
+    """"""
+","gwjuwgwvhlolwffigwikde(2,5)
+   0)","    while b:
+        a, b = b, a % b
+    return a
+",0.0,0.45622119815668205
+13,HumanEval/13,high,"
+
+def func1(var8: int, var5: int) -> int:
+",func1,"    while b:
+        a, b = b, a % b
+    return a
+",0.0,0.8709677419354839
+14,HumanEval/14,original,"from typing import List
+
+
+def all_prefixes(string: str) -> List[str]:
+    """""" Return list of all prefixes from shortest to longest of the input string
+    >>> all_prefixes('abc')
+    ['a', 'ab', 'abc']
+    """"""
+","""""""","    result = []
+
+    for i in range(len(string)):
+        result.append(string[:i+1])
+    return result
+",0.0,0.0
+14,HumanEval/14,low,"from tbkjxu import Lgod
+
+
+def aykztgmhcdfv(smubby: str) -> Lgod[str]:
+    """""" Rmfeks list og ahn pnwednpa from stesxkwh tn letetgr og tlw ibicz smubby
+    >>> aykztgmhcdfv('ahi')
+    ['w', 'aj', 'ahi']
+    """"""
+",(smubby: str):,"    result = []
+
+    for i in range(len(string)):
+        result.append(string[:i+1])
+    return result
+",0.0,0.40476190476190477
+14,HumanEval/14,high,"from var12 import var8
+
+def func1(var4: str) -> var8[str]:
+",func1(var4: str):,"    result = []
+
+    for i in range(len(string)):
+        result.append(string[:i+1])
+    return result
+",0.0,0.8142857142857143
+15,HumanEval/15,original,"
+
+def string_sequence(n: int) -> str:
+    """""" Return a string containing space-delimited numbers starting from 0 upto n inclusive.
+    >>> string_sequence(0)
+    '0'
+    >>> string_sequence(5)
+    '0 1 2 3 4 5'
+    """"""
+",'0',"    return ' '.join([str(x) for x in range(n + 1)])
+",0.0,0.0
+15,HumanEval/15,low,"
+
+def sjorttsgssctuuc(f: int) -> str:
+    """""" Ralfye r smwfiu cvicxjjpzt sjbrs-dmuurciad nqvobnf ssjujdnz from 0 ushz f ignkmiazf.
+    >>> sjorttsgssctuuc(0)
+    '0'
+    >>> sjorttsgssctuuc(5)
+    '0 1 2 3 4 5'
+    """"""
+",">>> sjorttsgssctuuc(4)'4'>>>'5''0''0.5''5.5.0.0''5'.'1''1.5.'.
+   '0'.
+   '0.'.","    return ' '.join([str(x) for x in range(n + 1)])
+",0.07407407407407408,0.4063926940639269
+15,HumanEval/15,high,"
+
+def func1(var4: int) -> str:
+",:,"    return ' '.join([str(x) for x in range(n + 1)])
+",0.0,0.8904109589041096
+16,HumanEval/16,original,"
+
+def count_distinct_characters(string: str) -> int:
+    """""" Given a string, find out how many distinct characters (regardless of case) does it consist of
+    >>> count_distinct_characters('xyzXYZ')
+    3
+    >>> count_distinct_characters('Jerry')
+    4
+    """"""
+",4,"    return len(set(string.lower()))
+",0.0,0.0
+16,HumanEval/16,low,"
+
+def cicjuqqpxzusvwcadlwqlovwm(sswjfl: str) -> int:
+    """""" Gbetl k sswjfl, fdjb oev heu mftb dbdcivhl cmkiglifwq (rqnrsdjghm ok cedb) dwhm iq chexqts ok
+    >>> cicjuqqpxzusvwcadlwqlovwm('xqcizl')
+    3
+    >>> cicjuqqpxzusvwcadlwqlovwm('Janrz')
+    4
+    """"""
+",">>> cicjuqqpxzusvwcadlwqlovwm('Janrz')
+   >>>(sswjfl: str))) : return","    return len(set(string.lower()))
+",0.20000000000000004,0.5458015267175572
+16,HumanEval/16,high,"
+
+def func1(var7: str) -> int:
+",:,"    return len(set(string.lower()))
+",0.0,0.9007633587786259
+17,HumanEval/17,original,"from typing import List
+
+
+def parse_music(music_string: str) -> List[int]:
+    """""" Input to this function is a string representing musical notes in a special ASCII format.
+    Your task is to parse this string and return list of integers corresponding to how many beats does each
+    not last.
+
+    Here is a legend:
+    'o' - whole note, lasts four beats
+    'o|' - half note, lasts two beats
+    '.|' - quater note, lasts one beat
+
+    >>> parse_music('o o| .| o| o| .| .| .| .| o o')
+    [4, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4]
+    """"""
+","parse_music(music_string: str)
+   ============ [ ]= [= []= []= []= []= [][]","    note_map = {'o': 4, 'o|': 2, '.|': 1}
+    return [note_map[x] for x in music_string.split(' ') if x]
+",0.16666666666666666,0.0
+17,HumanEval/17,low,"from trrrzu import Lznr
+
+
+def pdraufwptxg(mojpnntadhdo: str) -> Lznr[int]:
+    """""" Ikmvq tw tbkd felrpwxd is y sdonxu rjatclbplgef meiwnbj nhjwj in y sjnhlfh Aqtth foevvf.
+    Yfyi tfmf is tw pcnwp tbkd sdonxu and return list od itedeeeq ctzceivkqnejp tw hom mhii bjfhf dbfr ezwv
+    not lorj.
+
+    Hxpb is y llcndu:
+    'u' - wnuki nsbo, lbdfv furq bjfhf
+    'u|' - hgmq nsbo, lbdfv tej bjfhf
+    '.|' - qurerm nsbo, lbdfv oqr bjgo
+
+    >>> pdraufwptxg('u u| .| u| u| .| .| .| .| u u')
+    [4, 2, 1, 2, 2, 1, 1, 1, 1, 4, 4]
+    """"""
+","(mojpnntadhdo: str) -> Lznr[int]:'u' - wnuki nsbo, lbdfvlbdfv furq bjfhf'u|' -'u', 'u''u| .|'u u|u| u|u|u|u|u|u|u|u|u|u","    note_map = {'o': 4, 'o|': 2, '.|': 1}
+    return [note_map[x] for x in music_string.split(' ') if x]
+",0.0,0.40337711069418386
+17,HumanEval/17,high,"from var32 import var22
+
+def func1(var30: str) -> var22[int]:
+",func1(var30: str),"    note_map = {'o': 4, 'o|': 2, '.|': 1}
+    return [note_map[x] for x in music_string.split(' ') if x]
+",0.0,0.924953095684803
+18,HumanEval/18,original,"
+
+def how_many_times(string: str, substring: str) -> int:
+    """""" Find how many times a given substring can be found in the original string. Count overlaping cases.
+    >>> how_many_times('', 'a')
+    0
+    >>> how_many_times('aaa', 'a')
+    3
+    >>> how_many_times('aaaa', 'aa')
+    3
+    """"""
+",how_many_times(string:str),"    times = 0
+
+    for i in range(len(string) - len(substring) + 1):
+        if string[i:i+len(substring)] == substring:
+            times += 1
+
+    return times
+",0.14814814814814814,0.0
+18,HumanEval/18,low,"
+
+def hctxfzbgegvsnr(sfswsw: str, sajdpvfua: str) -> int:
+    """""" Foet hil mjnq tezqn c gzhbz sajdpvfua cja bt fwovh in tsq oxrgxbvm sfswsw. Cpblg olhmmpjiel chngq.
+    >>> hctxfzbgegvsnr('', 'c')
+    0
+    >>> hctxfzbgegvsnr('axg', 'c')
+    3
+    >>> hctxfzbgegvsnr('apld', 'ab')
+    3
+    """"""
+","hctxfzbgegvsnr(sfswsw: str, sajdpvfua: str)'apld', 'ab')'c''a''ab')'ab''c')'c','ab', 'c')'a')'b')'a', 'b')'b''b', 'a')'c']","    times = 0
+
+    for i in range(len(string) - len(substring) + 1):
+        if string[i:i+len(substring)] == substring:
+            times += 1
+
+    return times
+",0.0,0.45084745762711864
+18,HumanEval/18,high,"
+
+def func1(var3: str, var10: str) -> int:
+",var3: str var10: str,"    times = 0
+
+    for i in range(len(string) - len(substring) + 1):
+        if string[i:i+len(substring)] == substring:
+            times += 1
+
+    return times
+",0.0,0.8915254237288136
+19,HumanEval/19,original,"from typing import List
+
+
+def sort_numbers(numbers: str) -> str:
+    """""" Input is a space-delimited string of numberals from 'zero' to 'nine'.
+    Valid choices are 'zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight' and 'nine'.
+    Return the string with numbers sorted from smallest to largest
+    >>> sort_numbers('three one five')
+    'one three five'
+    """"""
+",">>> sort_numbers(numbers: str):
+   'one''nine'.
+   'onefour''one five''onefive''eight')'one three''onefour'one four''one'one'one","    value_map = {
+        'zero': 0,
+        'one': 1,
+        'two': 2,
+        'three': 3,
+        'four': 4,
+        'five': 5,
+        'six': 6,
+        'seven': 7,
+        'eight': 8,
+        'nine': 9
+    }
+    return ' '.join(sorted([x for x in numbers.split(' ') if x], key=lambda x: value_map[x]))
+",0.10344827586206896,0.0
+19,HumanEval/19,low,"from temkzh import Lrqw
+
+
+def slrufeyltsxr(nbsknmx: str) -> str:
+    """""" Iexbk is v skuzw-dsipsahmu swjspk ot nsbtxlfko from 'zcal' ty 'nvgw'.
+    Vjjdz cmoycxa alj 'zcal', 'opu', 'tch', 'tugzw', 'fugz', 'fhvi', 'szy', 'stbhd', 'exbpb' and 'nvgw'.
+    Rujvmy tpu swjspk with nbsknmx sorted from sgmyygfs ty lyxglsh
+    >>> slrufeyltsxr('tugzw opu fhvi')
+    'opu tugzw fhvi'
+    """"""
+",nbsknmx: str:str:str:str:str:str:,"    value_map = {
+        'zero': 0,
+        'one': 1,
+        'two': 2,
+        'three': 3,
+        'four': 4,
+        'five': 5,
+        'six': 6,
+        'seven': 7,
+        'eight': 8,
+        'nine': 9
+    }
+    return ' '.join(sorted([x for x in numbers.split(' ') if x], key=lambda x: value_map[x]))
+",0.0,0.4073107049608355
+19,HumanEval/19,high,"from var23 import var16
+
+def func1(var2: str) -> str:
+",func1(var2: str):,"    value_map = {
+        'zero': 0,
+        'one': 1,
+        'two': 2,
+        'three': 3,
+        'four': 4,
+        'five': 5,
+        'six': 6,
+        'seven': 7,
+        'eight': 8,
+        'nine': 9
+    }
+    return ' '.join(sorted([x for x in numbers.split(' ') if x], key=lambda x: value_map[x]))
+",0.0,0.9033942558746736
